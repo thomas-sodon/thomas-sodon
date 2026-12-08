@@ -22,4 +22,10 @@ Senior software engineer building AI developer tooling for the enterprise. 20 ye
 
 BS in Electrical Engineering, The College of New Jersey. IEEE-published: *Low-cost Advanced Encryption Standard (AES) VLSI architecture* (2005). SAFe 4 Scrum Master.
 
-Available for freelance work on Upwork.
+## Work with me
+
+Available for freelance work on Upwork, or directly:
+
+- **[AI PR review setup for your repo, $99](https://buy.stripe.com/14AfZabnWgcQg6KfvHebu01)**: I install and tune answerable-ai-review on your GitHub repository.
+- **[30-minute Claude agent consult, $49](https://buy.stripe.com/4gM3coajS1hW2fU3MZebu02)**: Claude Agent SDK, Claude Code workflows, or agent design.
+- **[Support my open-source AI tools](https://buy.stripe.com/6oUaEQ2Rq0dScUyerDebu00)**: pay what you want, from $1.
