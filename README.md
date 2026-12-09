@@ -24,6 +24,8 @@ BS in Electrical Engineering, The College of New Jersey. IEEE-published: *Low-co
 
 ## Work with me
 
+Website: [thomassodon.com](https://thomassodon.com) · Email: contact@thomassodon.com
+
 Available for freelance work on Upwork, or directly:
 
 - **[AI PR review setup for your repo, $99](https://buy.stripe.com/14AfZabnWgcQg6KfvHebu01)**: I install and tune answerable-ai-review on your GitHub repository.
