@@ -26,8 +26,12 @@ BS in Electrical Engineering, The College of New Jersey. IEEE-published: *Low-co
 
 Website: [thomassodon.com](https://thomassodon.com) · Email: contact@thomassodon.com
 
-Available for freelance work on Upwork, or directly:
+Available for freelance work through Upwork:
 
-- **[AI PR review setup for your repo, $99](https://buy.stripe.com/14AfZabnWgcQg6KfvHebu01)**: I install and tune answerable-ai-review on your GitHub repository.
-- **[30-minute Claude agent consult, $49](https://buy.stripe.com/4gM3coajS1hW2fU3MZebu02)**: Claude Agent SDK, Claude Code workflows, or agent design.
+- **[AI PR review setup for your repo, from $40](https://www.upwork.com/services/product/development-it-ai-code-review-on-your-github-pull-requests-with-claude-set-up-and-tested-2131489827983511439)**: I add answerable-ai-review to your GitHub repository and test it on a real pull request.
+- **[Spreadsheet and PDF tasks, from $50](https://thomassodon.com/office-tasks)**: merge files, pull details out of PDFs, or compare lists. No code needed.
+- **[30-minute Claude agent consult, $49](https://thomassodon.com/#services)**: Claude Agent SDK, Claude Code workflows, or agent design.
+
+Or support the open-source work:
+
 - **[Support my open-source AI tools](https://buy.stripe.com/6oUaEQ2Rq0dScUyerDebu00)**: pay what you want, from $1.
