@@ -5,7 +5,7 @@ Senior software engineer building AI developer tooling for the enterprise. 20 ye
 ## What I build
 
 - **AI developer tooling.** At Northwestern Mutual I help build the company's custom GitHub Copilot harness and built a general-purpose merge-request review agent on the Copilot SDK. Here on GitHub: Claude Agent SDK and Claude Code tooling.
-- **Payment microservices.** TypeScript and Java microservices on Kubernetes, backed by Postgres and DynamoDB on AWS, for transaction history and post-payment processing on Northwestern Mutual's Enterprise Payment Network (EPN).
+- **Payment microservices.** TypeScript and Java microservices on Kubernetes, backed by Postgres and DynamoDB on AWS, for transaction history on an enterprise payments platform. I led engineering for its transaction-history system and architected its retry framework.
 - **AWS data and serverless.** AWS Data Mesh with Glue, Athena and Terraform, Lambda and SAM event pipelines, resilient API clients.
 - **Test and verification systems.** Twelve years building protocol-testing tools at Gaming Laboratories International, then test automation at iCIMS.
 
@@ -14,24 +14,31 @@ Senior software engineer building AI developer tooling for the enterprise. 20 ye
 | Repo | What it is |
 |---|---|
 | [claude-code-pipeline](https://github.com/thomas-sodon/claude-code-pipeline) | Human-steered Claude Code pipeline: plan, implement test-first, review until clean, open the PR, monitor CI |
-| [answerable-ai-review](https://github.com/thomas-sodon/answerable-ai-review) | AI pull-request reviewer that blocks the merge until every finding is fixed, disputed or tracked, built on the Claude Agent SDK |
+| [answerable-ai-review](https://github.com/thomas-sodon/answerable-ai-review) | AI pull-request reviewer that blocks the merge until every finding is fixed, disputed or tracked, built on the Claude Agent SDK. On the [GitHub Marketplace](https://github.com/marketplace/actions/answerable-ai-review) |
+| [readonly-api-mcp](https://github.com/thomas-sodon/readonly-api-mcp) | A small MCP server that lets Claude look up records in a back-office REST API, and can only read. Only the fields you name reach the model |
 | [aws-sam-solana-bot](https://github.com/thomas-sodon/aws-sam-solana-bot) | Event-driven AWS SAM webhook processing with a resilient multi-provider RPC client (Solana) |
-| [maestro-agent](https://github.com/thomas-sodon/maestro-agent) | Archived R&D: a human-approved, self-evolving agent loop on the Claude Agent SDK |
+| [maestro-agent](https://github.com/thomas-sodon/maestro-agent) | Human-gated engineering agent on the Claude Agent SDK: turns issues into human-approved plans and tested pull requests. Active research project, proven so far only on its own code |
 
 ## Background
 
-BS in Electrical Engineering, The College of New Jersey. IEEE-published: *Low-cost Advanced Encryption Standard (AES) VLSI architecture* (2005). SAFe 4 Scrum Master.
+BS in Electrical and Electronics Engineering, The College of New Jersey. IEEE-published: *Low-cost Advanced Encryption Standard (AES) VLSI architecture* (2005). SAFe 4 Scrum Master.
 
 ## Work with me
 
+About 15 hours a week of freelance work, US Eastern time. All work is paid through [Upwork](https://www.upwork.com/freelancers/~01e732b9a563559cb5). On fixed-price work, Upwork holds the money until you approve it. You'll need an Upwork account, and Upwork adds its own client fees.
+
+- **[Spreadsheet or PDF task, from $50](https://thomassodon.com/office-tasks)**: merge files, pull details out of PDFs, or compare lists. No code needed.
+- **[Read-only MCP server for your REST API, from $90](https://thomassodon.com/mcp-server)**: let Claude look up orders, customers or tickets in your own system without being able to change anything.
+- **[AI pull request review, set up on your repo, from $40](https://www.upwork.com/services/product/development-it-ai-code-review-on-your-github-pull-requests-with-claude-set-up-and-tested-2131489827983511439)**: I add answerable-ai-review to your GitHub repository and test it on a real pull request.
+- **[Python or TypeScript script, from $50](https://www.upwork.com/services/product/development-it-python-or-typescript-script-to-automate-a-repetitive-task-with-tests-2131491392097659970)**: a script you can run yourself to automate a repetitive task, with tests.
+- **[30-minute Claude agent consult, $49](https://thomassodon.com/#services)**: Claude Agent SDK, Claude Code workflows, or agent design. Email me to book.
+
 Website: [thomassodon.com](https://thomassodon.com) · Email: contact@thomassodon.com
 
-Available for freelance work through Upwork:
+Or support the open-source work: **[pay what you want, from $1](https://buy.stripe.com/6oUaEQ2Rq0dScUyerDebu00)**.
 
-- **[AI PR review setup for your repo, from $40](https://www.upwork.com/services/product/development-it-ai-code-review-on-your-github-pull-requests-with-claude-set-up-and-tested-2131489827983511439)**: I add answerable-ai-review to your GitHub repository and test it on a real pull request.
-- **[Spreadsheet and PDF tasks, from $50](https://thomassodon.com/office-tasks)**: merge files, pull details out of PDFs, or compare lists. No code needed.
-- **[30-minute Claude agent consult, $49](https://thomassodon.com/#services)**: Claude Agent SDK, Claude Code workflows, or agent design.
+## Elsewhere
 
-Or support the open-source work:
-
-- **[Support my open-source AI tools](https://buy.stripe.com/6oUaEQ2Rq0dScUyerDebu00)**: pay what you want, from $1.
+- [LinkedIn](https://www.linkedin.com/in/thomas-sodon-02590149) · [X](https://x.com/thomas_sodon) · [Bluesky](https://bsky.app/profile/thomas-sodon.bsky.social) · [Upwork](https://www.upwork.com/freelancers/~01e732b9a563559cb5)
+- [Website Screenshot & PDF](https://apify.com/thomas_sodon/website-screenshot-pdf), an Apify Actor that turns web pages into screenshots or PDFs
+- [Slack Water](https://thomas-sodon.itch.io/slack-water), a browser puzzle game about the tide
