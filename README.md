@@ -27,7 +27,7 @@ BS in Electrical and Electronics Engineering, The College of New Jersey. IEEE-pu
 
 About 15 hours a week of freelance work, US Eastern time. All work is paid through [Upwork](https://www.upwork.com/freelancers/~01e732b9a563559cb5). On fixed-price work, Upwork holds the money until you approve it. You'll need an Upwork account, and Upwork adds its own client fees.
 
-- **[Spreadsheet or PDF task, from $50](https://thomassodon.com/office-tasks)**: merge files, pull details out of PDFs, or compare lists. No code needed.
+- **[Spreadsheet or PDF task, from $20](https://thomassodon.com/office-tasks)**: clean up one file or compare two lists for $20; merge files or pull details out of a folder of PDFs from $50. No code needed.
 - **[Read-only MCP server for your REST API, from $90](https://thomassodon.com/mcp-server)**: let Claude look up orders, customers or tickets in your own system without being able to change anything.
 - **[AI pull request review, set up on your repo, from $40](https://www.upwork.com/services/product/development-it-ai-code-review-on-your-github-pull-requests-with-claude-set-up-and-tested-2131489827983511439)**: I add answerable-ai-review to your GitHub repository and test it on a real pull request.
 - **[Python or TypeScript script, from $50](https://www.upwork.com/services/product/development-it-python-or-typescript-script-to-automate-a-repetitive-task-with-tests-2131491392097659970)**: a script you can run yourself to automate a repetitive task, with tests.
