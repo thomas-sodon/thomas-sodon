@@ -15,6 +15,7 @@ Senior software engineer building AI developer tooling for the enterprise. 20 ye
 |---|---|
 | [claude-code-pipeline](https://github.com/thomas-sodon/claude-code-pipeline) | Human-steered Claude Code pipeline: plan, implement test-first, review until clean, open the PR, monitor CI |
 | [answerable-ai-review](https://github.com/thomas-sodon/answerable-ai-review) | AI pull-request reviewer that blocks the merge until every finding is fixed, disputed or tracked, built on the Claude Agent SDK. On the [GitHub Marketplace](https://github.com/marketplace/actions/answerable-ai-review) |
+| [standing](https://github.com/thomas-sodon/standing) | Lets Calendly users' regular clients book a whole weekly or every-other-week series at once. Free, open source, live at [standing.thomassodon.com](https://standing.thomassodon.com). Not affiliated with Calendly |
 | [readonly-api-mcp](https://github.com/thomas-sodon/readonly-api-mcp) | A small MCP server that lets Claude look up records in a back-office REST API, and can only read. Only the fields you name reach the model |
 | [aws-sam-solana-bot](https://github.com/thomas-sodon/aws-sam-solana-bot) | Event-driven AWS SAM webhook processing with a resilient multi-provider RPC client (Solana) |
 | [maestro-agent](https://github.com/thomas-sodon/maestro-agent) | Human-gated engineering agent on the Claude Agent SDK: turns issues into human-approved plans and tested pull requests. Active research project, proven so far only on its own code |
