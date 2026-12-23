@@ -4,7 +4,7 @@ Senior software engineer building AI developer tooling for the enterprise. 20 ye
 
 ## What I build
 
-- **AI developer tooling.** At Northwestern Mutual I help build the company's custom GitHub Copilot harness and built a general-purpose merge-request review agent on the Copilot SDK. Here on GitHub: Claude Agent SDK and Claude Code tooling.
+- **AI developer tooling.** At Northwestern Mutual I help build the company's custom GitHub Copilot harness and built a general-purpose merge-request review agent on the Copilot SDK. I'm also hands-on with OpenAI Codex. Here on GitHub: Claude Agent SDK and Claude Code tooling.
 - **Payment microservices.** TypeScript and Java microservices on Kubernetes, backed by Postgres and DynamoDB on AWS, for transaction history on an enterprise payments platform. I led engineering for its transaction-history system and architected its retry framework.
 - **AWS data and serverless.** AWS Data Mesh with Glue, Athena and Terraform, Lambda and SAM event pipelines, resilient API clients.
 - **Test and verification systems.** Twelve years building protocol-testing tools at Gaming Laboratories International, then test automation at iCIMS.
@@ -16,7 +16,7 @@ Senior software engineer building AI developer tooling for the enterprise. 20 ye
 | [claude-code-pipeline](https://github.com/thomas-sodon/claude-code-pipeline) | Human-steered Claude Code pipeline: plan, implement test-first, review until clean, open the PR, monitor CI |
 | [answerable-ai-review](https://github.com/thomas-sodon/answerable-ai-review) | AI pull-request reviewer that blocks the merge until every finding is fixed, disputed or tracked, built on the Claude Agent SDK. On the [GitHub Marketplace](https://github.com/marketplace/actions/answerable-ai-review) |
 | [standing](https://github.com/thomas-sodon/standing) | Lets Calendly users' regular clients book a whole weekly or every-other-week series at once. Free, open source, live at [standing.thomassodon.com](https://standing.thomassodon.com). Not affiliated with Calendly |
-| [readonly-api-mcp](https://github.com/thomas-sodon/readonly-api-mcp) | A small MCP server that lets Claude look up records in a back-office REST API, and can only read. Only the fields you name reach the model |
+| [readonly-api-mcp](https://github.com/thomas-sodon/readonly-api-mcp) | A small MCP server that lets an AI app look up records in a back-office REST API, and can only read. Only the fields you name reach the model |
 | [aws-sam-solana-bot](https://github.com/thomas-sodon/aws-sam-solana-bot) | Event-driven AWS SAM webhook processing with a resilient multi-provider RPC client (Solana) |
 | [maestro-agent](https://github.com/thomas-sodon/maestro-agent) | Human-gated engineering agent on the Claude Agent SDK: turns issues into human-approved plans and tested pull requests. Active research project, proven so far only on its own code |
 | [modernization-pipeline](https://github.com/thomas-sodon/modernization-pipeline) | Claude Code workflows that rebuild an MS Access app as a Django app and test it against reference outputs of the original's queries, with a human approval gate at each stage. Run end to end on one demo so far, [Northwind](https://github.com/thomas-sodon/access-excel-to-django); no client engagement yet |
@@ -32,9 +32,9 @@ About 15 hours a week of freelance work, US Eastern time. Fixed prices, paid upf
 - **[AI Modernization: your old tools, rebuilt and tested, from $350](https://thomassodon.com/modernize)**: spreadsheets and macros, old desktop databases, tools you've outgrown, or steps done by hand. A fixed-price written review of one tool or workflow, with its risks, your options, where AI could save hours and a price range for a rebuild, or from $750 a fixed quote for the top fix. A rebuild is tested against results recorded from your old tool.
 - **[Spreadsheet or PDF task, from $20](https://thomassodon.com/office-tasks)**: merge files, pull details out of PDFs, or compare lists. No code needed.
 - **[Python or TypeScript script, from $50](https://thomassodon.com/#services)**: a script you can run yourself to automate a repetitive task; with tests from $120.
-- **[Read-only MCP server for your REST API, from $90](https://thomassodon.com/mcp-server)**: let Claude look up orders, customers or tickets in your own system without being able to change anything.
+- **[Read-only MCP server for your REST API, from $90](https://thomassodon.com/mcp-server)**: let your AI assistant look up orders, customers or tickets in your own system without being able to change anything.
 - **[AI pull request review, set up on your repo, from $40](https://thomassodon.com/answerable#help)**: I add answerable-ai-review to your GitHub repository and test it on a real pull request.
-- **[30-minute Claude agent consult, $49](https://thomassodon.com/#services)**: Claude Agent SDK, Claude Code workflows, or agent design. Book and pay on the site.
+- **[30-minute AI agent consult, $49](https://thomassodon.com/#services)**: the design of your agent or AI coding workflow. I'm hands-on with the GitHub Copilot SDK and CLI, OpenAI Codex, the Claude Agent SDK and Claude Code. Book and pay on the site.
 
 Website: [thomassodon.com](https://thomassodon.com) · Email: contact@thomassodon.com
 
