@@ -33,7 +33,7 @@ About 15 hours a week of freelance work, US Eastern time. Fixed prices, paid upf
 - **[Read-only MCP server for your REST API, from $90](https://thomassodon.com/mcp-server)**: let Claude look up orders, customers or tickets in your own system without being able to change anything.
 - **[AI pull request review, set up on your repo, from $40](https://thomassodon.com/answerable#help)**: I add answerable-ai-review to your GitHub repository and test it on a real pull request.
 - **[Python or TypeScript script, from $50](https://thomassodon.com/#services)**: a script you can run yourself to automate a repetitive task; with tests from $120.
-- **[Tested Rebuild: old Access database, reviewed and rebuilt, from $350](https://thomassodon.com/modernize)**: a fixed-price written review with a price range for a rebuild, or from $750 a fixed quote for the top fix. A rebuild is checked against the old tool's answers. Excel VBA reviews start once my Excel demo has passed its checks.
+- **[Old Access database, reviewed and rebuilt, from $350](https://thomassodon.com/modernize)**: a fixed-price written review with a price range for a rebuild, or from $750 a fixed quote for the top fix. A rebuild is checked against the old tool's answers.
 - **[30-minute Claude agent consult, $49](https://thomassodon.com/#services)**: Claude Agent SDK, Claude Code workflows, or agent design. Book and pay on the site.
 
 Website: [thomassodon.com](https://thomassodon.com) · Email: contact@thomassodon.com
